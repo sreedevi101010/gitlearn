@@ -1,5 +1,3 @@
 print('Hello world')
-print('change 5')
-print('new change for feature-1')
 print('new change for feature-1')
 print('change2 on feature')
